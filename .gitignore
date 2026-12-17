@@ -1,0 +1,39 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# Datasets and generated exports (keep the packaged reference fixtures)
+MNIST/
+# Questa / ModelSim
+work/
+transcript
+transcript.*
+*.wlf
+*.qdb
+*.qpg
+*.qtl
+*.mti
+*.mpf_new
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+# Vivado
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.bit
+*.dcp
+# Editors and OS
+*.bak
+.DS_Store
+Thumbs.db
